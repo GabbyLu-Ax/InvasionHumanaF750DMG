@@ -106,7 +106,7 @@ public class PlayerController : MonoBehaviour
 
             if (CheckGround.isGround)
             {
-                //animator.SetBool("isJump", true);
+                animator.SetBool("isJump", true);
                 CheckGround.isGround = false;
                 canDoubleJump = true;
                 rigi.linearVelocity = new Vector2(rigi.linearVelocity.x, 0f);
@@ -128,7 +128,7 @@ public class PlayerController : MonoBehaviour
                 {
                     if (canDoubleJump)
                     {
-                        //animator.SetBool("doubleJump", true);
+                        animator.SetBool("doubleJump", true);
                         CheckGround.isGround = false;
                         rigi.linearVelocity = new Vector2(rigi.linearVelocity.x, 0f);
                         rigi.AddForce(Vector2.up * doubleJump, ForceMode2D.Impulse);
@@ -142,7 +142,7 @@ public class PlayerController : MonoBehaviour
 
         }
 
-        /*if (CheckGround.isGround == true)
+        if (CheckGround.isGround == true)
         {
             animator.SetBool("isJump", false);
             animator.SetBool("doubleJump", false);
@@ -155,7 +155,7 @@ public class PlayerController : MonoBehaviour
             animator.SetBool("isFall", rigi.linearVelocity.y < 0);
 
 
-        }*/
+        }
 
     }
 
@@ -168,12 +168,12 @@ public class PlayerController : MonoBehaviour
 
         if (move.x != 0 && CheckGround.isGround)
         {
-            // animator.SetBool("isWalk", true);
+            animator.SetBool("isWalk", true);
 
         }
         else
         {
-            //animator.SetBool("isWalk", false);
+            animator.SetBool("isWalk", false);
 
         }
 
@@ -184,7 +184,7 @@ public class PlayerController : MonoBehaviour
         }
         else
         {
-            //animator.SetBool("isRun", false);
+            animator.SetBool("isRun", false);
 
         }
 
@@ -216,7 +216,7 @@ public class PlayerController : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Obstacle"))
         {
-            //animator.SetTrigger("isHit");
+            animator.SetTrigger("isHit");
             Time.timeScale = 1f;
             SceneManager.LoadScene(SceneManager.GetActiveScene().name);
         }

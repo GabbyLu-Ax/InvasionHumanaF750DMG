@@ -123,11 +123,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 33
-        y: 40
+        y: 36
         width: 15
-        height: 13
+        height: 17
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -141,28 +141,6 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Minas_1
-      rect:
-        serializedVersion: 2
-        x: 33
-        y: 35
-        width: 14
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9c25989b24e3bd5b0800000000000000
-      internalID: -5342608076643413303
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: Minas_2
       rect:
         serializedVersion: 2
@@ -171,7 +149,7 @@ TextureImporter:
         width: 14
         height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -188,7 +166,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: d107efbc5b292b24da7bb62b3d0ac1f1
     internalID: 0
     vertices: []
     indices: 
