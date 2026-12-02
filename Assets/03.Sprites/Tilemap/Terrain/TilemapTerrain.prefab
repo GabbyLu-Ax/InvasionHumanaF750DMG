@@ -1984,7 +1984,7 @@ GameObject:
   - component: {fileID: 2271192748094918993}
   - component: {fileID: 5744943756761583766}
   m_Layer: 0
-  m_Name: New Tile Palette
+  m_Name: TilemapTerrain
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

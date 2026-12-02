@@ -143,19 +143,19 @@ TextureImporter:
       name: DisparoHuman_0
       rect:
         serializedVersion: 2
-        x: 0
+        x: 6
         y: 0
-        width: 32
-        height: 48
+        width: 22
+        height: 34
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c57201b3b349915b0800000000000000
+      spriteID: 12ff8e25bf8d3514dbc7efc3ba28c863
       internalID: -5397119696311933092
       vertices: []
       indices: 
@@ -165,19 +165,19 @@ TextureImporter:
       name: DisparoHuman_1
       rect:
         serializedVersion: 2
-        x: 32
+        x: 38
         y: 0
-        width: 32
-        height: 48
+        width: 23
+        height: 34
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 405c571e47893bbf0800000000000000
+      spriteID: 843f82ce3b9fe3e4081d2aa0e9c775e7
       internalID: -309736321592212220
       vertices: []
       indices: 
@@ -187,19 +187,19 @@ TextureImporter:
       name: DisparoHuman_2
       rect:
         serializedVersion: 2
-        x: 64
+        x: 70
         y: 0
-        width: 32
-        height: 48
+        width: 24
+        height: 34
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2c2d0305cdfc36a90800000000000000
+      spriteID: 80519fe342c782149baa9d750ae47904
       internalID: -7321780024029162814
       vertices: []
       indices: 
@@ -209,19 +209,19 @@ TextureImporter:
       name: DisparoHuman_3
       rect:
         serializedVersion: 2
-        x: 96
+        x: 102
         y: 0
-        width: 32
-        height: 48
+        width: 24
+        height: 34
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0c57b6070a575f600800000000000000
+      spriteID: 7871e761d5d56dc4e9742f6c344e3a3e
       internalID: 501436265462986176
       vertices: []
       indices: 
@@ -231,19 +231,19 @@ TextureImporter:
       name: DisparoHuman_4
       rect:
         serializedVersion: 2
-        x: 128
+        x: 132
         y: 0
-        width: 32
-        height: 48
+        width: 25
+        height: 34
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4963db1c0134e61c0800000000000000
+      spriteID: dae0bc298522d3d4e96d643555561fb3
       internalID: -4508592437702347116
       vertices: []
       indices: 
@@ -253,19 +253,19 @@ TextureImporter:
       name: DisparoHuman_5
       rect:
         serializedVersion: 2
-        x: 160
+        x: 164
         y: 0
-        width: 32
-        height: 48
+        width: 25
+        height: 34
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d6e233c4ec9bbc900800000000000000
+      spriteID: ae9e4e31e5167ec469ef90dd757a077e
       internalID: 705862062306438765
       vertices: []
       indices: 
@@ -275,19 +275,19 @@ TextureImporter:
       name: DisparoHuman_6
       rect:
         serializedVersion: 2
-        x: 192
+        x: 196
         y: 0
-        width: 32
-        height: 48
+        width: 25
+        height: 34
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 617f013511909d2f0800000000000000
+      spriteID: 533e68be71e13d245a9b9f7a625848b4
       internalID: -947716276572063978
       vertices: []
       indices: 
@@ -297,19 +297,19 @@ TextureImporter:
       name: DisparoHuman_7
       rect:
         serializedVersion: 2
-        x: 224
+        x: 228
         y: 0
-        width: 32
-        height: 48
+        width: 25
+        height: 34
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: caec15cb3597b4c20800000000000000
+      spriteID: 520d0ddbf62125a498beadc880062b75
       internalID: 3191778161470852780
       vertices: []
       indices: 
@@ -319,19 +319,19 @@ TextureImporter:
       name: DisparoHuman_8
       rect:
         serializedVersion: 2
-        x: 256
+        x: 260
         y: 0
-        width: 32
-        height: 48
+        width: 25
+        height: 34
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cb32c25ca5686c2d0800000000000000
+      spriteID: 8653ac16d1eba954182d30cc9b06de0e
       internalID: -3258769555942792260
       vertices: []
       indices: 
@@ -341,19 +341,19 @@ TextureImporter:
       name: DisparoHuman_9
       rect:
         serializedVersion: 2
-        x: 288
+        x: 294
         y: 0
-        width: 32
-        height: 48
+        width: 24
+        height: 34
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e3585e30b71472d60800000000000000
+      spriteID: 7eb79e4c2ea92f04ba91d79d95c69286
       internalID: 7865327270828016958
       vertices: []
       indices: 
@@ -373,7 +373,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":48.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       DisparoHuman_0: -5397119696311933092
       DisparoHuman_1: -309736321592212220
