@@ -1,9 +1,13 @@
-using UnityEngine;
 using System.Collections;
 using TMPro;
+using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class Dialogue : MonoBehaviour
 {
+    [SerializeField] private InputActionAsset inputActionAssets;
+    private InputAction interact;
+    private InputAction activeDialogue;
 
     [SerializeField] private GameObject gameObject;
     [SerializeField] private GameObject dialoguePanel;
@@ -15,13 +19,22 @@ public class Dialogue : MonoBehaviour
     private int lineText;
     [SerializeField, TextArea(4, 6)] private string[] dialogueLines;
 
+
+    private void Awake()
+    {
+        interact = inputActionAssets.FindAction("Interact");
+        activeDialogue = inputActionAssets.FindAction("ActiveDialogue");
+
+
+    }
     private void Update()
     {
-        if (!didDialogueStart && Input.GetButtonDown("Fire1"))
+        if (!didDialogueStart && activeDialogue.WasPressedThisFrame())
         {
             StartDialogue();
 
         }
+
 
     }
     private void StartDialogue()
@@ -36,6 +49,22 @@ public class Dialogue : MonoBehaviour
 
     }
 
+
+    private void NextDialogueLine()
+    {
+        lineText++;
+        if (lineText < dialogueLines.Length)
+        {
+            StartCoroutine(ShowLine());
+        }
+        else
+        {
+            didDialogueStart = false;
+            dialoguePanel.SetActive(false);
+            gameObject.SetActive(true);
+        }
+    }
+
     IEnumerator ShowLine()// Corutina
     {
         dialogueText.text = string.Empty;
@@ -43,7 +72,7 @@ public class Dialogue : MonoBehaviour
         foreach (char ch in dialogueLines[lineText])
         {
             dialogueText.text += ch;
-            yield return new WaitForSeconds(typingTime);
+            yield return new WaitForSecondsRealtime(typingTime);
         }
     }
 

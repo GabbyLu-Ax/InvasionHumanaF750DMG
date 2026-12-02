@@ -38,7 +38,9 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private bool lookingRight = true;
 
 
-    //Detector de pared
+    //Vidas
+    public GameObject[] hearts;
+    private int life;
 
 
     //Variables de musgo y hielo
@@ -90,11 +92,8 @@ public class PlayerController : MonoBehaviour
 
         }
 
-        //Vision
+
         RotateView(move.x);
-
-        //Animación
-
 
 
     }
