@@ -5,11 +5,17 @@ public class ProjectilesControllers : MonoBehaviour
     [SerializeField] private Transform spawnPosition;
     [SerializeField] private GameObject prefab;
 
+    private void Start()
+    {
+        Invoke("CreateProjectile", 0f);
+
+    }
+
 
     public void CreateProjectile()
     {
 
-        //Crear un objeto
+        Debug.Log("Disparo");
         Instantiate(prefab, spawnPosition.position, Quaternion.identity);
     }
 

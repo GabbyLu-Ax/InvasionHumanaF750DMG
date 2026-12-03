@@ -211,17 +211,6 @@ public class PlayerController : MonoBehaviour
         transform.localScale = scale;
     }
 
-    private void OnCollisionEnter2D(Collision2D collision)
-    {
-        if (collision.gameObject.CompareTag("Obstacle"))
-        {
-            animator.SetTrigger("isHit");
-            Time.timeScale = 1f;
-            SceneManager.LoadScene(SceneManager.GetActiveScene().name);
-        }
-    }
-
-
 
     private void OnTriggerStay2D(Collider2D collision)
     {

@@ -165,6 +165,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d015c6e8c84ed37408fa2b50d114c104, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Minas
+  sprite: {fileID: 1983788814299904545}
+  tiempo: 0.5
+  fuegoDuration: 3
 --- !u!1 &3609522848489446011
 GameObject:
   m_ObjectHideFlags: 0
@@ -177,6 +180,7 @@ GameObject:
   - component: {fileID: 8794996120157641255}
   - component: {fileID: 6211447196935536222}
   - component: {fileID: 7540746155508129276}
+  - component: {fileID: 460184686707148143}
   m_Layer: 0
   m_Name: Fuego_0
   m_TagString: Obstacle
@@ -317,6 +321,19 @@ CapsuleCollider2D:
   m_Offset: {x: -0.036312103, y: -0.40240192}
   m_Size: {x: 0.44519615, y: 0.44519615}
   m_Direction: 0
+--- !u!114 &460184686707148143
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3609522848489446011}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7303891b04c31a544809594249716d6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: "Assembly-CSharp::HacerDa\xF1o"
+  "da\xF1o": 20
 --- !u!1 &7626578221559125201
 GameObject:
   m_ObjectHideFlags: 0

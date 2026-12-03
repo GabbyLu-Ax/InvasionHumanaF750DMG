@@ -1,24 +1,44 @@
+using System;
+using System.Collections;
 using UnityEngine;
 
 public class Minas : MonoBehaviour
 {
 
+    [SerializeField] private SpriteRenderer sprite;
+    [SerializeField] private float tiempo;
+    [SerializeField] private float fuegoDuration;
+
+    private bool activoFuego = false;
+
     public void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.CompareTag("Player"))
+        if (!activoFuego && collision.CompareTag("Player"))
         {
-            GetComponent<SpriteRenderer>().enabled = false;
-            gameObject.transform.GetChild(0).gameObject.SetActive(true);
+            StartCoroutine(Prender());
+
         }
 
     }
-    public void OnTriggerExit2D(Collider2D collision)
+
+    public IEnumerator Prender() //Corrutina
     {
-        if (collision.CompareTag("Player"))
-        {
-            GetComponent<SpriteRenderer>().enabled = true;
-            gameObject.transform.GetChild(0).gameObject.SetActive(false);
-        }
+        activoFuego = true;
+        sprite = GetComponent<SpriteRenderer>();
+        GameObject fuego = transform.GetChild(0).gameObject;
+
+        yield return new WaitForSeconds(tiempo);
+
+        sprite.enabled = false;
+        fuego.SetActive(true);
+
+        yield return new WaitForSeconds(fuegoDuration);
+
+        sprite.enabled = true;
+        fuego.SetActive(false);
+        activoFuego = false;
 
     }
+
+
 }

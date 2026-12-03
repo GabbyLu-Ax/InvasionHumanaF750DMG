@@ -20,9 +20,6 @@ TextureImporter:
   - first:
       213: 3811217355242854133
     second: DobleSalto_5
-  - first:
-      213: 7972504009564597730
-    second: DobleSalto_6
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -69,7 +66,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 110
+  spritePixelsToUnits: 100
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -127,32 +124,6 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: Android
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 0
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WindowsStoreApps
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 0
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
@@ -160,12 +131,12 @@ TextureImporter:
       name: DobleSalto_0
       rect:
         serializedVersion: 2
-        x: 15
+        x: 31
         y: 0
-        width: 434
-        height: 512
+        width: 426
+        height: 497
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -182,12 +153,12 @@ TextureImporter:
       name: DobleSalto_1
       rect:
         serializedVersion: 2
-        x: 543
+        x: 559
         y: 0
-        width: 410
-        height: 512
+        width: 434
+        height: 473
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -201,15 +172,37 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
+      name: DobleSalto_2
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 7
+        width: 418
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b824db089b768140800000000000000
+      internalID: 4721597152308242608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
       name: DobleSalto_3
       rect:
         serializedVersion: 2
-        x: 1055
-        y: 7
-        width: 450
-        height: 505
+        x: 1567
+        y: 0
+        width: 426
+        height: 497
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -226,12 +219,12 @@ TextureImporter:
       name: DobleSalto_4
       rect:
         serializedVersion: 2
-        x: 1567
+        x: 2095
         y: 0
-        width: 410
-        height: 512
+        width: 418
+        height: 497
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -245,23 +238,23 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DobleSalto_6
+      name: DobleSalto_5
       rect:
         serializedVersion: 2
-        x: 2063
+        x: 2607
         y: 0
-        width: 434
-        height: 512
+        width: 410
+        height: 497
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2eda974182604ae60800000000000000
-      internalID: 7972504009564597730
+      spriteID: 5f6dd0dedf924e430800000000000000
+      internalID: 3811217355242854133
       vertices: []
       indices: 
       edges: []
@@ -270,7 +263,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 86d0f1b329254fd4c85662c6ac574809
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -286,7 +279,6 @@ TextureImporter:
       DobleSalto_3: 7043460955091208878
       DobleSalto_4: -1128175453234020158
       DobleSalto_5: 3811217355242854133
-      DobleSalto_6: 7972504009564597730
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
