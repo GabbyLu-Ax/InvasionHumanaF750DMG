@@ -60,6 +60,8 @@ public class PlayerController : MonoBehaviour
         moveAction = inputActionAssets.FindAction("Move");
         jumpAction = inputActionAssets.FindAction("Jump");
         runAction = inputActionAssets.FindAction("Run");
+        CheckGround.isGround = false;
+        enterSand = false;
 
     }
 

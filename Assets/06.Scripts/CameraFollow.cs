@@ -42,9 +42,9 @@ public class CameraFollow : MonoBehaviour
             transform.position = new Vector3(transform.position.x, -0.2f, transform.position.z);
         }
 
-        if (transform.position.y > 16f)
+        if (transform.position.y > 19.36f)
         {
-            transform.position = new Vector3(transform.position.x, 16f, transform.position.z);
+            transform.position = new Vector3(transform.position.x, 19.36f, transform.position.z);
         }
 
     }

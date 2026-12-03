@@ -3,51 +3,42 @@ using UnityEngine.Rendering;
 
 public class DisparoEnemin : MonoBehaviour
 {
-    [SerializeField] private SpriteRenderer spriteHuman;
-    public Transform controladorDiapro;
-    public float distanciaLinea;
-    public LayerMask CapaJugador;
-    public bool jugadorEnRango;
-    private Vector2 direccion;
+    [SerializeField] private Transform spawnPosition;
+    [SerializeField] private GameObject prefab;
 
+    [SerializeField] private float timeInvoke;
+    private float time = 0f;
+    private bool disparar = true;
+
+    private void Start()
+    {
+        Invoke("CreateProjectile", 0f);
+
+    }
 
     private void Update()
     {
-
-        if (spriteHuman.flipX == true)
-        {
-            direccion = Vector2.left;
-        }
-        else
-        {
-            direccion = Vector2.right;
-        }
-
-        jugadorEnRango = Physics2D.Raycast(controladorDiapro.position, direccion, distanciaLinea, CapaJugador);
-
-        if (jugadorEnRango)
-        {
-
-        }
-    }
-
-    private void OnDrawGizmos()
-    {
-        if (controladorDiapro == null || spriteHuman == null)
+        if (!disparar)
         {
             return;
         }
 
+        time += Time.deltaTime;
 
-        if (spriteHuman.flipX == true)
+        if (time >= timeInvoke)
         {
-            direccion = Vector2.left;
+            CreateProjectile();
+            time = 0f;
         }
-        else
-        {
-            direccion = Vector2.right;
-        }
-        Gizmos.color = Color.red;
-        Gizmos.DrawLine(controladorDiapro.position, direccion * distanciaLinea);
+
     }
+
+    public void CreateProjectile()
+    {
+
+        //Crear un objeto
+        Instantiate(prefab, spawnPosition.position, Quaternion.identity);
+    }
+
 }
+

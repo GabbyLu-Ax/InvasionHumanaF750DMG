@@ -9,6 +9,10 @@ public class Dialogue : MonoBehaviour
     private InputAction interact;
     private InputAction activeDialogue;
 
+    [SerializeField] private AudioSource audioSor;
+    [SerializeField] private AudioClip sonido;
+
+
     [SerializeField] private GameObject gameObject;
     [SerializeField] private GameObject dialoguePanel;
     [SerializeField] private TMP_Text dialogueText;
@@ -34,6 +38,10 @@ public class Dialogue : MonoBehaviour
             StartDialogue();
 
         }
+        else if (interact.WasCompletedThisFrame())
+        {
+            NextDialogueLine();
+        }
 
 
     }
@@ -52,6 +60,8 @@ public class Dialogue : MonoBehaviour
 
     private void NextDialogueLine()
     {
+        StopAllCoroutines();
+        audioSor.Stop();
         lineText++;
         if (lineText < dialogueLines.Length)
         {
@@ -68,17 +78,22 @@ public class Dialogue : MonoBehaviour
     IEnumerator ShowLine()// Corutina
     {
         dialogueText.text = string.Empty;
+        audioSor.clip = sonido;
+        audioSor.loop = true;
+        audioSor.Play();
 
         foreach (char ch in dialogueLines[lineText])
         {
             dialogueText.text += ch;
             yield return new WaitForSecondsRealtime(typingTime);
         }
+
+        audioSor.Stop();
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.gameObject.CompareTag("Player"))
+        if (collision.CompareTag("Player"))
         {
             isPlayerInRange = true;
             gameObject.SetActive(true);
@@ -91,7 +106,7 @@ public class Dialogue : MonoBehaviour
 
     private void OnTriggerExit2D(Collider2D collision)
     {
-        if (collision.gameObject.CompareTag("Player"))
+        if (collision.CompareTag("Player"))
         {
             isPlayerInRange = false;
             gameObject.SetActive(false);

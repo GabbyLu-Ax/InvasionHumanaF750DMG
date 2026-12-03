@@ -1,0 +1,628 @@
+fileFormatVersion: 2
+guid: cdcb2d52d447c784e8a6edba6f4f737f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5436873837951011827
+    second: Proyecto nuevo_0
+  - first:
+      213: 7231761549670581525
+    second: Proyecto nuevo_1
+  - first:
+      213: -748472634165996884
+    second: Proyecto nuevo_2
+  - first:
+      213: 1465228862357038376
+    second: Proyecto nuevo_3
+  - first:
+      213: -2437143916826844601
+    second: Proyecto nuevo_4
+  - first:
+      213: -8987181115835639875
+    second: Proyecto nuevo_5
+  - first:
+      213: -6616670675827113629
+    second: Proyecto nuevo_6
+  - first:
+      213: 302212719399685060
+    second: Proyecto nuevo_7
+  - first:
+      213: -3243266465848119655
+    second: Proyecto nuevo_8
+  - first:
+      213: -6822938873640543324
+    second: Proyecto nuevo_9
+  - first:
+      213: -8659505758452644543
+    second: Proyecto nuevo_10
+  - first:
+      213: -5944865923917540278
+    second: Proyecto nuevo_11
+  - first:
+      213: -3679024302421518982
+    second: Proyecto nuevo_12
+  - first:
+      213: -147797027910801009
+    second: Proyecto nuevo_13
+  - first:
+      213: 6171114333411657699
+    second: Proyecto nuevo_14
+  - first:
+      213: -2116787815313681756
+    second: Proyecto nuevo_15
+  - first:
+      213: -545019308204022011
+    second: Proyecto nuevo_16
+  - first:
+      213: 5760165283832470508
+    second: Proyecto nuevo_17
+  - first:
+      213: -8073949614608912033
+    second: Proyecto nuevo_18
+  - first:
+      213: -8641922994151260848
+    second: Proyecto nuevo_19
+  - first:
+      213: 5649505751768655690
+    second: Proyecto nuevo_20
+  - first:
+      213: -8323868132138684522
+    second: Proyecto nuevo_21
+  - first:
+      213: -1862039400376892963
+    second: Proyecto nuevo_22
+  - first:
+      213: 3636000840669772346
+    second: Proyecto nuevo_23
+  - first:
+      213: -6994132010726556543
+    second: Proyecto nuevo_24
+  - first:
+      213: 4940592348518230463
+    second: Proyecto nuevo_25
+  - first:
+      213: 3913099874215791621
+    second: Proyecto nuevo_26
+  - first:
+      213: 4790960211549243176
+    second: Proyecto nuevo_27
+  - first:
+      213: 3231149521954656274
+    second: Proyecto nuevo_28
+  - first:
+      213: -8042124247051335030
+    second: Proyecto nuevo_29
+  - first:
+      213: 3965918267254094790
+    second: Proyecto nuevo_30
+  - first:
+      213: -5394279659203542388
+    second: Proyecto nuevo_31
+  - first:
+      213: 1239507992417225185
+    second: Proyecto nuevo_32
+  - first:
+      213: -92421750518848639
+    second: Proyecto nuevo_33
+  - first:
+      213: 6592146835788753772
+    second: Proyecto nuevo_34
+  - first:
+      213: 5763629556964154726
+    second: Proyecto nuevo_35
+  - first:
+      213: 17801887654194649
+    second: Proyecto nuevo_36
+  - first:
+      213: 7793305520031085501
+    second: Proyecto nuevo_37
+  - first:
+      213: 4528687781054949068
+    second: Proyecto nuevo_38
+  - first:
+      213: -1047391609894052819
+    second: Proyecto nuevo_39
+  - first:
+      213: -8189301672909346587
+    second: Proyecto nuevo_40
+  - first:
+      213: -3658028790304362725
+    second: Proyecto nuevo_41
+  - first:
+      213: -8290991642454309761
+    second: Proyecto nuevo_42
+  - first:
+      213: -4451969564385527091
+    second: Proyecto nuevo_43
+  - first:
+      213: -5768474580378750767
+    second: Proyecto nuevo_44
+  - first:
+      213: -1541662501113516589
+    second: Proyecto nuevo_45
+  - first:
+      213: -2353043714114539887
+    second: Proyecto nuevo_46
+  - first:
+      213: -7932518007989699043
+    second: Proyecto nuevo_47
+  - first:
+      213: 5750159121523786011
+    second: Proyecto nuevo_48
+  - first:
+      213: 6298194795404839076
+    second: Proyecto nuevo_49
+  - first:
+      213: -2983840926162221990
+    second: Proyecto nuevo_50
+  - first:
+      213: 5199415597366063574
+    second: Proyecto nuevo_51
+  - first:
+      213: 4762722474493524446
+    second: Proyecto nuevo_52
+  - first:
+      213: -7636673950363254546
+    second: Proyecto nuevo_53
+  - first:
+      213: -1435741381894634224
+    second: Proyecto nuevo_54
+  - first:
+      213: -8819690780598678445
+    second: Proyecto nuevo_55
+  - first:
+      213: 7956004257622722536
+    second: Proyecto nuevo_56
+  - first:
+      213: -798380052825755388
+    second: Proyecto nuevo_57
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Proyecto nuevo_0
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 572
+        width: 272
+        height: 413
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d04b058dc085c84b0800000000000000
+      internalID: -5436873837951011827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Proyecto nuevo_1
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 572
+        width: 298
+        height: 435
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515817c50d06c5460800000000000000
+      internalID: 7231761549670581525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Proyecto nuevo_4
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 571
+        width: 320
+        height: 410
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742280b25868d2ed0800000000000000
+      internalID: -2437143916826844601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Proyecto nuevo_6
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 570
+        width: 358
+        height: 298
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361c493b31ddc24a0800000000000000
+      internalID: -6616670675827113629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Proyecto nuevo_7
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 73
+        width: 347
+        height: 384
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb4c6afddca13400800000000000000
+      internalID: 302212719399685060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Proyecto nuevo_12
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 349
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a75d226a3ea71fcc0800000000000000
+      internalID: -3679024302421518982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Proyecto nuevo_13
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 110
+        width: 357
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f89a48cd26be2fdf0800000000000000
+      internalID: -147797027910801009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Proyecto nuevo_19
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 104
+        width: 358
+        height: 199
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d755dd2d8b11880800000000000000
+      internalID: -8641922994151260848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Proyecto nuevo_30
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 205
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cbb9e7d6a5c90730800000000000000
+      internalID: 3965918267254094790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Proyecto nuevo_45
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 127
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dda6919f1aea9ae0800000000000000
+      internalID: -1541662501113516589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Proyecto nuevo_55
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 110
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35cc0a9b6f92a9580800000000000000
+      internalID: -8819690780598678445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Proyecto nuevo_58
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 75
+        width: 402
+        height: 399
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51149b97b15ea0347ae4fac4a5c6e12a
+      internalID: 1641268155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 692a26b64594a4a489082e4f870cafb9
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Proyecto nuevo_0: -5436873837951011827
+      Proyecto nuevo_1: 7231761549670581525
+      Proyecto nuevo_10: -8659505758452644543
+      Proyecto nuevo_11: -5944865923917540278
+      Proyecto nuevo_12: -3679024302421518982
+      Proyecto nuevo_13: -147797027910801009
+      Proyecto nuevo_14: 6171114333411657699
+      Proyecto nuevo_15: -2116787815313681756
+      Proyecto nuevo_16: -545019308204022011
+      Proyecto nuevo_17: 5760165283832470508
+      Proyecto nuevo_18: -8073949614608912033
+      Proyecto nuevo_19: -8641922994151260848
+      Proyecto nuevo_2: -748472634165996884
+      Proyecto nuevo_20: 5649505751768655690
+      Proyecto nuevo_21: -8323868132138684522
+      Proyecto nuevo_22: -1862039400376892963
+      Proyecto nuevo_23: 3636000840669772346
+      Proyecto nuevo_24: -6994132010726556543
+      Proyecto nuevo_25: 4940592348518230463
+      Proyecto nuevo_26: 3913099874215791621
+      Proyecto nuevo_27: 4790960211549243176
+      Proyecto nuevo_28: 3231149521954656274
+      Proyecto nuevo_29: -8042124247051335030
+      Proyecto nuevo_3: 1465228862357038376
+      Proyecto nuevo_30: 3965918267254094790
+      Proyecto nuevo_31: -5394279659203542388
+      Proyecto nuevo_32: 1239507992417225185
+      Proyecto nuevo_33: -92421750518848639
+      Proyecto nuevo_34: 6592146835788753772
+      Proyecto nuevo_35: 5763629556964154726
+      Proyecto nuevo_36: 17801887654194649
+      Proyecto nuevo_37: 7793305520031085501
+      Proyecto nuevo_38: 4528687781054949068
+      Proyecto nuevo_39: -1047391609894052819
+      Proyecto nuevo_4: -2437143916826844601
+      Proyecto nuevo_40: -8189301672909346587
+      Proyecto nuevo_41: -3658028790304362725
+      Proyecto nuevo_42: -8290991642454309761
+      Proyecto nuevo_43: -4451969564385527091
+      Proyecto nuevo_44: -5768474580378750767
+      Proyecto nuevo_45: -1541662501113516589
+      Proyecto nuevo_46: -2353043714114539887
+      Proyecto nuevo_47: -7932518007989699043
+      Proyecto nuevo_48: 5750159121523786011
+      Proyecto nuevo_49: 6298194795404839076
+      Proyecto nuevo_5: -8987181115835639875
+      Proyecto nuevo_50: -2983840926162221990
+      Proyecto nuevo_51: 5199415597366063574
+      Proyecto nuevo_52: 4762722474493524446
+      Proyecto nuevo_53: -7636673950363254546
+      Proyecto nuevo_54: -1435741381894634224
+      Proyecto nuevo_55: -8819690780598678445
+      Proyecto nuevo_56: 7956004257622722536
+      Proyecto nuevo_57: -798380052825755388
+      Proyecto nuevo_58: 1641268155
+      Proyecto nuevo_59: -1207523721
+      Proyecto nuevo_6: -6616670675827113629
+      Proyecto nuevo_7: 302212719399685060
+      Proyecto nuevo_8: -3243266465848119655
+      Proyecto nuevo_9: -6822938873640543324
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
