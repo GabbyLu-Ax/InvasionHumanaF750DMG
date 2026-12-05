@@ -200,7 +200,7 @@ Canvas:
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_TargetDisplay: 0
 --- !u!224 &102771857
 RectTransform:
@@ -351,7 +351,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
   m_UiScaleMode: 0
   m_ReferencePixelsPerUnit: 100
-  m_ScaleFactor: 1
+  m_ScaleFactor: 0.01
   m_ReferenceResolution: {x: 800, y: 600}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
@@ -379,7 +379,7 @@ Canvas:
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
   m_UseReflectionProbes: 0
-  m_AdditionalShaderChannelsFlag: 0
+  m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
   m_SortingOrder: 0
@@ -636,7 +636,7 @@ Transform:
   m_GameObject: {fileID: 1162431840}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 6.03731, y: -0.3047, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -950,11 +950,11 @@ RectTransform:
   - {fileID: 1319798377}
   m_Father: {fileID: 1160217388}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 1, y: 0}
-  m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: -23.781006, y: 34.798004}
-  m_SizeDelta: {x: 298.438, y: 158.40399}
-  m_Pivot: {x: 1, y: 0}
+  m_AnchorMin: {x: 1, y: 1}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: -23.781128, y: -39.75403}
+  m_SizeDelta: {x: 261.284, y: 139.24597}
+  m_Pivot: {x: 1, y: 1}
 --- !u!114 &1864604702
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1075,7 +1075,7 @@ Transform:
   m_GameObject: {fileID: 1978567070}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.0126, y: 0.0539, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1107,7 +1107,8 @@ VideoPlayer:
   - {fileID: 0}
   m_DirectAudioVolumes:
   - 1
-  m_Url: http://www.youtube.com/watch?v=IQwdp5tUJII&t=3s
+  m_Url: "file://C:/Users/pinzo/Documents/Gabriela Pinz\xF3n/SENA/TERCER TRIMESTRE/DANIEL
+    GACHA/InvasionHumanaF750DMG/Assets/StreamingAssets/Intro.mp4"
   m_EnabledAudioTracks: 01
   m_DirectAudioMutes: 00
   m_ControlledAudioTrackCount: 1
@@ -1123,8 +1124,8 @@ SceneRoots:
   m_Roots:
   - {fileID: 1860442181}
   - {fileID: 102771857}
+  - {fileID: 196813978}
   - {fileID: 1074615425}
   - {fileID: 108325789}
-  - {fileID: 196813978}
   - {fileID: 1978567071}
   - {fileID: 1162431842}

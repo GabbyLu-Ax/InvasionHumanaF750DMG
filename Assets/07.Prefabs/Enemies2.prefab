@@ -170,7 +170,7 @@ Transform:
   m_GameObject: {fileID: 5980481455581859741}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 3.18, y: -5.45, z: 0}
+  m_LocalPosition: {x: 9.23, y: -5.45, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -185,8 +185,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2710718919980848196}
-  - component: {fileID: 7520266606840489290}
   - component: {fileID: 6656360723100759732}
+  - component: {fileID: 3869968259498664386}
   m_Layer: 0
   m_Name: EnemyDamage
   m_TagString: Obstacle
@@ -209,8 +209,21 @@ Transform:
   m_Children: []
   m_Father: {fileID: 6728857239186258949}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!61 &7520266606840489290
-BoxCollider2D:
+--- !u!114 &6656360723100759732
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6839326715642519125}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7303891b04c31a544809594249716d6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: "Assembly-CSharp::HacerDa\xF1o"
+  "da\xF1o": 25
+--- !u!70 &3869968259498664386
+CapsuleCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -243,31 +256,9 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.016919255, y: -0.18378723}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0, y: 0}
-    oldSize: {x: 0, y: 0}
-    newSize: {x: 0, y: 0}
-    adaptiveTilingThreshold: 0
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Size: {x: 1.0338385, y: 1.6814206}
-  m_EdgeRadius: 0
---- !u!114 &6656360723100759732
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6839326715642519125}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7303891b04c31a544809594249716d6d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: "Assembly-CSharp::HacerDa\xF1o"
-  "da\xF1o": 25
+  m_Offset: {x: 0.013223171, y: -0.10137522}
+  m_Size: {x: 0.91431713, y: 2.101905}
+  m_Direction: 0
 --- !u!1 &7001777930458568533
 GameObject:
   m_ObjectHideFlags: 0

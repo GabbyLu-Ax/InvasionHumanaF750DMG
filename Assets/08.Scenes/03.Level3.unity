@@ -3165,6 +3165,10 @@ PrefabInstance:
       propertyPath: m_Offset.y
       value: 0.99259853
       objectReference: {fileID: 0}
+    - target: {fileID: 3156557476606277515, guid: 78b4a1f3eccaa594fa8e53f224768da3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 4.89
+      objectReference: {fileID: 0}
     - target: {fileID: 7475936994616372450, guid: 78b4a1f3eccaa594fa8e53f224768da3, type: 3}
       propertyPath: m_Name
       value: Enemies2
